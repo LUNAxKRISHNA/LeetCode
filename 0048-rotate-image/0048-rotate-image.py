@@ -9,4 +9,3 @@ class Solution:
             for j in range(i + 1, r):
                 matrix[i][j], matrix[j][i] = matrix[j][i], matrix[i][j]
             matrix[i].reverse()
-        return matrix
